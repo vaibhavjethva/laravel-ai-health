@@ -1,0 +1,25 @@
+{
+    "name": "vaibhavjethva/laravel-ai-health",
+    "description": "Health checks for Laravel AI providers via ai:health Artisan command.",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.3",
+        "illuminate/support": "^11.0|^12.0",
+        "laravel/ai": "^0.2|0.x-dev"
+    },
+    "autoload": {
+        "psr-4": {
+            "VaibhavJethva\\LaravelAiHealth\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "VaibhavJethva\\LaravelAiHealth\\AiHealthServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
